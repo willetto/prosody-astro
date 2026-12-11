@@ -7,8 +7,8 @@
   command = "pnpm install --frozen-lockfile && pnpm astro build"
 
 [build.environment]
-  # Ensure a modern Node runtime compatible with Astro 5
-  NODE_VERSION = "20"
+  # Astro 7 and Sanity Studio 7 need Node 22.21 or later
+  NODE_VERSION = "22"
 
 # Form processing configuration
 # Netlify will automatically detect forms with data-netlify="true"

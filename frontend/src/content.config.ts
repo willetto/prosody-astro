@@ -1,6 +1,12 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection } from "astro:content";
+import { glob } from "astro/loaders";
+import { z } from "astro/zod";
+
+const markdownIn = (folder: string) =>
+  glob({ base: `./src/content/${folder}`, pattern: "**/*.md" });
 
 const integrations = defineCollection({
+  loader: markdownIn("integrations"),
   schema: ({ image }) =>
     z.object({
       description: z.string(),
@@ -22,6 +28,7 @@ const integrations = defineCollection({
     }),
 });
 const helpcenter = defineCollection({
+  loader: markdownIn("helpcenter"),
   schema: z.object({
     category: z.string().optional(),
     description: z.string(),
@@ -40,6 +47,7 @@ const helpcenter = defineCollection({
   }),
 });
 const changelog = defineCollection({
+  loader: markdownIn("changelog"),
   schema: ({ image }) =>
     z.object({
       description: z.string(),
@@ -53,12 +61,14 @@ const changelog = defineCollection({
 });
 
 const infopages = defineCollection({
+  loader: markdownIn("infopages"),
   schema: z.object({
     page: z.string(),
     pubDate: z.date(),
   }),
 });
 const team = defineCollection({
+  loader: markdownIn("team"),
   schema: ({ image }) =>
     z.object({
       bio: z.string().optional(),
@@ -80,6 +90,7 @@ const team = defineCollection({
 });
 
 const postsCollection = defineCollection({
+  loader: markdownIn("posts"),
   schema: ({ image }) =>
     z.object({
       description: z.string(),
