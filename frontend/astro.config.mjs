@@ -19,10 +19,12 @@ export default defineConfig({
     defaultStrategy: "hover",
   },
   trailingSlash: "ignore",
+  // Astro 7 defaults to "jsx" whitespace rules; keep the Astro 5 output.
+  compressHTML: true,
   vite: {
     plugins: [tailwindcss()],
-    css: {
-      devSourcemap: true,
+    dev: {
+      sourcemap: { css: true },
     },
   },
   markdown: {

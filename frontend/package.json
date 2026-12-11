@@ -12,22 +12,22 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/check": "0.9.4",
-    "@astrojs/mdx": "^4.3.14",
+    "@astrojs/check": "0.9.12",
+    "@astrojs/mdx": "^8.1.6",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.7",
-    "@astrojs/svelte": "^7.2.5",
+    "@astrojs/svelte": "^9.1.6",
     "@astrolib/seo": "^1.0.0-beta.8",
     "@lucide/astro": "^0.539.0",
-    "@sanity/client": "^6.29.1",
-    "@sanity/image-url": "^1.2.0",
+    "@sanity/client": "^8.18.0",
+    "@sanity/image-url": "^2.2.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^5.18.2",
-    "astro-portabletext": "^0.11.4",
-    "groq": "^3.99.0",
+    "astro": "^7.4.14",
+    "astro-portabletext": "^1.0.1",
+    "groq": "^7.0.0",
     "imagesloaded": "^5.0.0",
     "lucide-react": "^0.539.0",
-    "sharp": "^0.34.5",
+    "sharp": "^0.35.6",
     "svelte": "^5.60.2",
     "tailwind-scrollbar-hide": "^2.0.0",
     "tailwindcss": "^4.3.5"
@@ -45,6 +45,6 @@
     "eslint-plugin-array-func": "^5.1.1",
     "eslint-plugin-sort-keys": "^2.3.5",
     "typescript": "^5.9.3",
-    "vite": "^6.4.6"
+    "vite": "^8.4.2"
   }
 }
